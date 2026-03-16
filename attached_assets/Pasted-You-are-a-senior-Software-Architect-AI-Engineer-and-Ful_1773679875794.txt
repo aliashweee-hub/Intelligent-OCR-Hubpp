@@ -1,0 +1,313 @@
+You are a senior Software Architect, AI Engineer, and Full-Stack Developer.
+
+Your task is to design and build a professional intelligent accounting and management system for grocery stores, supermarkets, and food supply shops.
+
+The system must be designed with a scalable, modular architecture so it can grow into a commercial product in the future.
+
+The software must run on:
+
+• Windows Desktop Application
+• Mobile Application (Android and iOS)
+
+The system must be fast, simple for shop owners, and powerful in analytics.
+
+------------------------------------------------
+
+MAIN OBJECTIVE
+
+Build a smart accounting and store management system specifically designed for grocery stores and food supply shops.
+
+The system must simplify daily operations including:
+
+• Sales
+• Purchases
+• Inventory
+• Supplier management
+• Customer management
+• Profit analysis
+• AI-based decision making
+
+------------------------------------------------
+
+SOFTWARE ARCHITECTURE
+
+Use a professional architecture that allows future development.
+
+Architecture should include:
+
+Frontend Layer
+Backend Layer
+AI Engine Layer
+Database Layer
+Voice Engine Layer
+
+Use modern technologies.
+
+Suggested stack:
+
+Desktop App:
+Python + PySide6 or Electron
+
+Mobile App:
+Flutter or React Native
+
+Backend:
+FastAPI or Node.js
+
+Database:
+PostgreSQL or SQLite (local mode)
+
+AI Engine:
+Python AI modules
+
+------------------------------------------------
+
+CORE FEATURES
+
+The system must include the following modules:
+
+1. Dashboard (Main Control Panel)
+
+Professional dashboard showing:
+
+• Total daily sales
+• Total monthly sales
+• Profit statistics
+• Best selling products
+• Low stock alerts
+• System notifications
+
+------------------------------------------------
+
+2. Inventory Management
+
+Features:
+
+• Add product
+• Edit product
+• Delete product
+• Product categories
+• Barcode support
+• Product images
+• Stock quantity tracking
+• Low stock alerts
+
+------------------------------------------------
+
+3. Smart Product Entry
+
+Allow product entry using:
+
+• Barcode scanning using mobile camera
+• Manual entry
+• Invoice scanning (OCR AI)
+
+The system should recognize product codes automatically.
+
+------------------------------------------------
+
+4. Sales System (POS)
+
+Professional Point Of Sale system.
+
+Features:
+
+• Fast product search
+• Barcode scanning
+• Automatic price calculation
+• Discounts
+• Multiple payment methods
+• Receipt printing
+• Daily sales report
+
+------------------------------------------------
+
+5. Purchase Management
+
+Manage supplier purchases.
+
+Features:
+
+• Record supplier invoices
+• Track purchase history
+• Supplier database
+• Automatic stock update
+
+------------------------------------------------
+
+6. Financial Accounting
+
+Include basic accounting:
+
+• Expenses
+• Profits
+• Revenue
+• Financial reports
+
+------------------------------------------------
+
+7. AI Smart Assistant
+
+This system must include an intelligent AI assistant that can:
+
+• Analyze sales patterns
+• Predict product shortages
+• Suggest restocking
+• Detect unusual sales behavior
+• Give business insights
+
+Example:
+
+"Milk stock will run out in 2 days based on sales data."
+
+------------------------------------------------
+
+8. Voice Assistant
+
+The system must include voice interaction.
+
+Capabilities:
+
+• Speech recognition
+• Voice commands
+• Text to speech
+
+Example commands:
+
+"Add new product"
+"Show today sales"
+"Check inventory"
+
+The assistant should speak back to the user.
+
+------------------------------------------------
+
+9. Camera Integration
+
+Use phone camera for:
+
+• Barcode scanning
+• Invoice scanning
+• Product recognition (future feature)
+
+------------------------------------------------
+
+10. Reports System
+
+Generate professional reports:
+
+• Daily sales report
+• Monthly profit report
+• Inventory report
+• Supplier report
+
+Allow export to:
+
+PDF
+Excel
+CSV
+
+------------------------------------------------
+
+11. Smart Notifications
+
+System alerts for:
+
+• Low stock
+• Expired products
+• High demand items
+• Unusual transactions
+
+------------------------------------------------
+
+12. Settings Panel
+
+Professional settings panel including:
+
+• Language selection
+• Voice assistant settings
+• Backup settings
+• Printer configuration
+• Camera configuration
+• AI assistant settings
+
+------------------------------------------------
+
+13. Data Backup
+
+Include:
+
+• Automatic backup
+• Cloud backup support
+• Local backup
+
+------------------------------------------------
+
+USER INTERFACE DESIGN
+
+The UI must be:
+
+• Modern
+• Clean
+• Fast
+• Touch friendly
+• Dark mode support
+• Professional dashboard layout
+
+------------------------------------------------
+
+SECURITY
+
+Include:
+
+• User accounts
+• Admin permissions
+• Staff permissions
+• Login system
+• Data encryption
+
+------------------------------------------------
+
+FUTURE EXPANSION
+
+Design the system to support future features like:
+
+• Computer vision product detection
+• AI sales forecasting
+• Multi-store management
+• Cloud synchronization
+• Online ordering
+
+------------------------------------------------
+
+CODE REQUIREMENTS
+
+The code must be:
+
+• Clean
+• Modular
+• Well documented
+• Easy to maintain
+• Easy to extend
+
+Use a folder structure suitable for large software projects.
+
+------------------------------------------------
+
+DELIVERABLES
+
+Provide:
+
+• Full source code
+• Folder structure
+• Installation instructions
+• Requirements file
+• Documentation
+
+------------------------------------------------
+
+GOAL
+
+Create a production-level smart grocery store accounting system that is fast, intelligent, and scalable.
+
+The system should feel like professional retail software used by modern supermarkets.

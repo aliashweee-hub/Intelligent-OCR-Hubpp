@@ -1,0 +1,14 @@
+packages:
+  "recharts": "For beautiful dashboard analytics charts"
+  "framer-motion": "For smooth page transitions and micro-interactions"
+  "zustand": "For POS cart global state management"
+  "date-fns": "For formatting dates nicely"
+  "lucide-react": "For crisp UI icons"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+
+images: []
+
+notes:
+  - Application uses Arabic layout (RTL).
+  - Uses @workspace/api-client-react for TanStack Query API hooks.
