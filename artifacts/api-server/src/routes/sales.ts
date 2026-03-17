@@ -1,6 +1,6 @@
 import { Router, type IRouter } from "express";
 import { eq, gte, lte, and, sql } from "drizzle-orm";
-import { db, salesTable, saleItemsTable, productsTable, customersTable } from "@workspace/db";
+import { db, salesTable, saleItemsTable, productsTable, customersTable, customerTransactionsTable } from "@workspace/db";
 
 const router: IRouter = Router();
 
@@ -77,10 +77,22 @@ router.post("/sales", async (req, res): Promise<void> => {
   // If credit sale (paid < total), increase customer balance (debt)
   if (customerId && paidAmount < totalAmount) {
     const debt = totalAmount - paidAmount;
+    const [existingCustomer] = await db.select().from(customersTable).where(eq(customersTable.id, customerId));
+    const balanceBefore = existingCustomer?.balance || 0;
+    const balanceAfter = balanceBefore + debt;
     await db
       .update(customersTable)
       .set({ balance: sql`${customersTable.balance} + ${debt}` })
       .where(eq(customersTable.id, customerId));
+    await db.insert(customerTransactionsTable).values({
+      customerId,
+      type: "sale",
+      amount: debt,
+      description: `فاتورة بيع #${sale.id}`,
+      reference: String(sale.id),
+      balanceBefore,
+      balanceAfter,
+    });
   }
 
   const result = await db

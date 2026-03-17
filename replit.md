@@ -33,6 +33,20 @@ lib/
 └── db/                 # Drizzle ORM schema + DB connection
 ```
 
+## New Features (Professional Upgrade Phase)
+
+- **Camera Barcode Scanning** via @zxing/browser - real-time scanning with auto-focus, scan line animation, back camera preference
+- **Multi-Currency** - Saudi Riyal (SAR), Yemeni Riyal (YER), Dollar (USD) - persisted via Zustand, available on all pages
+- **Low Stock Page** - dedicated page with progress bars, statistics, "order now" button
+- **Customer Transactions History** - full account statement per customer with debit/credit/balance ledger
+- **Manual Debt Entry** - add debt with description (e.g. "بسكويت + عصير")
+- **3-Mode POS Payment** - Cash (with change calculation), Card, Credit (آجل - adds to customer debt)
+- **Invoice Discount** - per-invoice discount field
+- **Floating Voice Button** - global mic button on every page with quick commands
+- **Product CRUD Modal** - full edit/add form with image URL preview, barcode camera, profit preview
+- **Category Filter in POS** - filter products by category with chip buttons
+- **Out-of-Stock Indicators** - products show "نفد" badge and are disabled in POS
+
 ## Features
 
 ### 1. Dashboard (لوحة التحكم)

@@ -12,9 +12,18 @@ import Expenses from "./pages/expenses";
 import Ledger from "./pages/ledger";
 import AiAssistant from "./pages/ai-assistant";
 import SettingsPage from "./pages/settings";
+import LowStock from "./pages/low-stock";
 import NotFound from "./pages/not-found";
 
-const queryClient = new QueryClient();
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      retry: 1,
+      staleTime: 30_000,
+      refetchOnWindowFocus: false,
+    }
+  }
+});
 
 function Router() {
   return (
@@ -23,6 +32,7 @@ function Router() {
         <Route path="/" component={Dashboard} />
         <Route path="/pos" component={POS} />
         <Route path="/inventory" component={Inventory} />
+        <Route path="/low-stock" component={LowStock} />
         <Route path="/categories" component={Categories} />
         <Route path="/customers" component={Customers} />
         <Route path="/suppliers" component={Suppliers} />
